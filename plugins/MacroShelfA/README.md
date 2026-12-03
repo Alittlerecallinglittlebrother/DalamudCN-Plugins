@@ -1,6 +1,6 @@
 # Macro Shelf-A
 
-当前在线版本 **0.9.6.28**。作者 **Akl**。DalamudCN API 15 / .NET 10。
+当前在线版本 **0.9.6.29**。作者 **Akl**。DalamudCN API 15 / .NET 10。
 
 插件简介：**当我受够了FF14那糟糕的宏指令**。
 
@@ -10,9 +10,13 @@
 
     https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/repo.json
 
-保存后搜索 **Macro Shelf-A**。已添加仓库的玩家可刷新插件安装器后更新。若启用了同名本地开发版，先停用以免重复加载。更新后可用 `/aklmacro version` 确认实际版本 **0.9.6.28**。
+保存后搜索 **Macro Shelf-A**。已添加仓库的玩家可刷新插件安装器后更新。若启用了同名本地开发版，先停用以免重复加载。更新后可用 `/aklmacro version` 确认实际版本 **0.9.6.29**。
 
-[插件包](0.9.6.28/MacroShelfA.zip) · [发布说明](0.9.6.28/RELEASE.md) · [SHA256](0.9.6.28/SHA256SUMS.txt)
+[插件包](0.9.6.29/MacroShelfA.zip) · [发布说明](0.9.6.29/RELEASE.md) · [SHA256](0.9.6.29/SHA256SUMS.txt)
+
+## 0.9.6.29 国服 7.59
+
+适配国服 7.59 的原生宏执行、取消和表情诊断。极短间隔表情遵循游戏自身的冷却和排队，旧舞序中的密集动作可能显示不全。
 
 ## 0.9.6.28 时间轴执行提示
 
