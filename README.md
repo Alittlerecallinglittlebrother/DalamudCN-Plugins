@@ -17,6 +17,7 @@
 - [门铃迎宾（DoorbellCN）](plugins/DoorbellCN/README.md)
 - `XivPing`
 - [Pet Companion（宠物随行）](https://github.com/Alittlerecallinglittlebrother/PetCompanion)
+- [无限套装（GearSetNative）](plugins/GearSetNative/README.md)
 
 ## 在线安装
 
