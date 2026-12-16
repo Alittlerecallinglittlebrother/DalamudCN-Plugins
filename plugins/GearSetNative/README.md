@@ -1,8 +1,8 @@
 # 无限套装
 
-<img src="1.3.3.0/icon.png" alt="无限套装" width="96" height="96">
+<img src="1.3.4.0/icon.png" alt="无限套装" width="96" height="96">
 
-**1.3.3.0**　·　TheFuckWorld　·　国服 7.59　·　卫月 API 15
+**1.3.4.0**　·　TheFuckWorld　·　国服 7.59　·　卫月 API 15
 
 把各职业的常用装备保存到当前角色的本地档案中，按名称、编号或职业查找，单击整行即可切换。
 
@@ -16,11 +16,13 @@ https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugin
 
 已经订阅此仓库的玩家直接刷新即可。使用同名本地开发版时，请先备份配置、停用旧加载位置并重启游戏，避免同时加载两个版本。
 
-## 1.3.3 更新
+## 1.3.4 更新
 
-**升级前请在「设置 → 数据管理」导出档案。** 原生换装穿错同款防具或首饰时，插件会核对实物并尝试补换。若穿戴差异持续稳定，将提前提示，缩短等待。
+**升级前请先导出档案并保留完整配置目录。** 若主窗提示专用槽有变化，先切到另一套原生装备，再点「修复专用槽」并核对编号。确认该槽仍可供插件使用后重新授权，随后再点击想穿的套装。已有套装无需重建。
 
-保存或更新套装会记录面部配饰。旧套装可继续使用，需要补录眼镜时请穿好整套装备和配饰，再右键更新。旧版无法读取带面部配饰字段的新档案，回退方法见[发布说明](1.3.3.0/RELEASE.md)。
+旧原件会保留，今后恢复时使用重新授权时该槽的装备。若该槽已经另作他用，请改选其他闲置槽。详见[发布说明](1.3.4.0/RELEASE.md)。
+
+保存或更新套装时会记录面部配饰。旧套装需要补录眼镜时，请穿好整套装备和配饰再右键更新。1.3.2 及更早版本无法直接读取带面部配饰字段的档案。
 
 ## 首次使用
 
@@ -31,4 +33,4 @@ https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugin
 
 当前版本使用国服 7.59、卫月 15.0.4.2 的指定构建。版本校验未通过时，原生界面和写入功能会停用。
 
-[安装包](1.3.3.0/GearSetNative.zip) · [发布说明](1.3.3.0/RELEASE.md) · [SHA-256](1.3.3.0/SHA256SUMS.txt) · [对应源码（AGPL v3）](https://github.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/releases/download/GearSetNative-v1.3.3.0/GearSetNative-1.3.3.0-source.zip)
+[安装包](1.3.4.0/GearSetNative.zip) · [发布说明](1.3.4.0/RELEASE.md) · [SHA-256](1.3.4.0/SHA256SUMS.txt) · [对应源码（AGPL v3）](https://github.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/releases/download/GearSetNative-v1.3.4.0/GearSetNative-1.3.4.0-source.zip)
