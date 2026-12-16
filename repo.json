@@ -260,7 +260,7 @@
     "InternalName": "GearSetNative",
     "Punchline": "当我受够了FF14糟糕的套装管理",
     "Description": "当我受够了FF14糟糕的套装管理",
-    "AssemblyVersion": "1.3.5.0",
+    "AssemblyVersion": "1.3.6.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
@@ -274,9 +274,9 @@
     "CanUnloadAsync": false,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/tree/main/plugins/GearSetNative",
-    "IconUrl": "https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/plugins/GearSetNative/1.3.5.0/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/plugins/GearSetNative/1.3.5.0/GearSetNative.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/plugins/GearSetNative/1.3.5.0/GearSetNative.zip",
-    "Changelog": "新增「删除所选备份」。在「设置 → 数据管理 → 恢复备份」中选中一份配置备份或套装历史，点击左下角按钮并确认即可删除。时间显示到秒。删除无法撤销，主档异常时暂停删除。"
+    "IconUrl": "https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/plugins/GearSetNative/1.3.6.0/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/plugins/GearSetNative/1.3.6.0/GearSetNative.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/plugins/GearSetNative/1.3.6.0/GearSetNative.zip",
+    "Changelog": "适配国服卫月 15.0.4.3，保留 15.0.4.2 支持。新增 /gearnative status 查看版本与核验原因。原生功能未通过核验时，可在卫月能加载插件的前提下只读查看本地套装。升级无需删除档案或重新绑定专用槽。"
   }
 ]
