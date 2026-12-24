@@ -18,6 +18,7 @@
 - `XivPing`
 - [Pet Companion（宠物随行）](https://github.com/Alittlerecallinglittlebrother/PetCompanion)
 - [无限套装（GearSetNative）](plugins/GearSetNative/README.md)
+- [建筑隐藏（HideBackground）](plugins/HideBackground/README.md)
 
 ## 在线安装
 

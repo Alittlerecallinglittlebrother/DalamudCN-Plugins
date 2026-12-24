@@ -278,5 +278,29 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/plugins/GearSetNative/1.3.8.0/GearSetNative.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/plugins/GearSetNative/1.3.8.0/GearSetNative.zip",
     "Changelog": "改善不同渠道的卫月兼容性。仅 ClientStructs 构建标识变化时，不再直接进入只读模式。仍会核对游戏文件、组件依赖、原生结构和关键调用。使用 /gearnative status 查看结果，升级无需删除档案或重新绑定专用槽。"
+  },
+  {
+    "Author": "断水剑",
+    "Name": "建筑隐藏",
+    "InternalName": "HideBackground",
+    "AssemblyVersion": "1.0.0.2",
+    "Description": "嗯！",
+    "ApplicableVersion": "2026.11.25.0000.0000",
+    "Tags": [
+      "utility",
+      "建筑隐藏"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "一键隐藏或恢复建筑和背景，支持拍照模式。",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/tree/main/plugins/HideBackground",
+    "IconUrl": "https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/plugins/HideBackground/1.0.0.2/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/plugins/HideBackground/1.0.0.2/HideBackground.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/plugins/HideBackground/1.0.0.2/HideBackground.zip",
+    "Changelog": "支持国服 7.59 拍照模式。输入 /hidebg 打开设置。使用过深海回响的建筑隐藏功能时，请先恢复建筑并重启游戏。"
   }
 ]
