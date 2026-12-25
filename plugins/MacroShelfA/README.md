@@ -1,6 +1,6 @@
 # Macro Shelf-A
 
-当前在线版本 **0.9.6.29**。作者 **Akl**。DalamudCN API 15 / .NET 10。
+当前在线版本 **0.9.6.30**。作者 **Akl**。DalamudCN API 15 / .NET 10。
 
 插件简介：**当我受够了FF14那糟糕的宏指令**。
 
@@ -10,9 +10,13 @@
 
     https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/repo.json
 
-保存后搜索 **Macro Shelf-A**。已添加仓库的玩家可刷新插件安装器后更新。若启用了同名本地开发版，先停用以免重复加载。更新后可用 `/aklmacro version` 确认实际版本 **0.9.6.29**。
+保存后搜索 **Macro Shelf-A**。已添加仓库的玩家可刷新插件安装器后更新。若启用了同名本地开发版，先停用以免重复加载。更新后可用 `/aklmacro version` 确认实际版本 **0.9.6.30**。
 
-[插件包](0.9.6.29/MacroShelfA.zip) · [发布说明](0.9.6.29/RELEASE.md) · [SHA256](0.9.6.29/SHA256SUMS.txt)
+[插件包](0.9.6.30/MacroShelfA.zip) · [发布说明](0.9.6.30/RELEASE.md) · [SHA256](0.9.6.30/SHA256SUMS.txt)
+
+## 0.9.6.30 宏编辑器修复
+
+修复宏编辑区滚出可视范围后再次显示时可能发生的崩溃。
 
 ## 0.9.6.29 国服 7.59
 
