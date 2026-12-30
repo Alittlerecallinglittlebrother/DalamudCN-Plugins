@@ -172,15 +172,16 @@
     "Author": "断水剑",
     "Name": "插件收纳盒",
     "InternalName": "PluginShelf",
-    "AssemblyVersion": "0.2.1.0",
-    "Description": "常用插件快捷入口与分组总控。支持一键启用、停用组内插件，保留插件文件和配置。",
+    "AssemblyVersion": "0.2.1.1",
+    "Description": "收藏常用插件的主界面、设置和命令，从快捷栏直接打开。\n支持单独或整组启停插件，并记住同名插件中选定的副本。停用时保留插件文件和配置。",
+    "Changelog": "适配新版橙月，修复单项开关和整组启停。只更新当前方案中选定的插件副本，保留收藏、分组和副本选择。",
     "Punchline": "轻松收纳，一键直达。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": ["launcher", "plugins", "favorites", "快捷栏", "收纳"],
     "RepoUrl": "https://github.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/tree/main/plugins/PluginShelf",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/plugins/PluginShelf/0.2.1.0/PluginShelf.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/plugins/PluginShelf/0.2.1.0/PluginShelf.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/plugins/PluginShelf/0.2.1.1/PluginShelf.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/main/plugins/PluginShelf/0.2.1.1/PluginShelf.zip"
   },
   {
     "Author": "Aida Enna、断水剑",
