@@ -1,8 +1,8 @@
 # 无限套装
 
-<img src="1.3.8.0/icon.png" alt="无限套装" width="96" height="96">
+<img src="1.4.1.0/icon.png" alt="无限套装" width="96" height="96">
 
-**1.3.8.0**　·　TheFuckWorld　·　国服 7.59　·　卫月 API 15
+**1.4.1.0**　·　TheFuckWorld　·　国服 7.59　·　卫月 API 15
 
 把各职业的常用装备保存到当前角色的本地档案中，按名称、编号或职业查找，单击整行即可切换。
 
@@ -15,6 +15,14 @@ https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugin
 ```
 
 已经订阅此仓库的玩家直接刷新即可。使用同名本地开发版时，请先备份配置、停用旧加载位置并重启游戏，避免同时加载两个版本。
+
+## 1.4.1 联动与换装优化
+
+搭配 [Macro Shelf-A 0.9.7.1](../MacroShelfA/README.md)，可在宏编辑器里搜索套装并插入 `/igs 编号`。联动沿用一个专用槽，不需要常开套装窗口。手动换装仍可独立使用。
+
+登录后会在空闲时分批预读装备，执行宏前优先读取用到的套装。遇到 716（游戏正在读取数据）时，会在换装发出前限时复查。等级不足或缺件仍会阻止换装。用 `/gearnative status` 可查看最近一次换装的耗时。
+
+手动连续选择时只保留最后一次尚未发出的选择，最长等待 1.2 秒。宏请求最多等待 180 毫秒发出，换装未确认时后续动作继续执行。两次换装建议至少间隔 1.2 秒。详见[发布说明](1.4.1.0/RELEASE.md)。
 
 ## 1.3.8 更新
 
@@ -41,4 +49,4 @@ https://raw.githubusercontent.com/Alittlerecallinglittlebrother/DalamudCN-Plugin
 3. 穿好装备，点击「保存当前套装」。左键切换，右键查看、更新、改名、排序或删除本地档案。
 4. 「设置 → 数据管理」可备份或迁移档案。更换专用槽或卸载前，如需还原，请先切到另一套，再恢复并核对原生套装。
 
-[安装包](1.3.8.0/GearSetNative.zip) · [发布说明](1.3.8.0/RELEASE.md) · [SHA-256](1.3.8.0/SHA256SUMS.txt) · [对应源码（AGPL v3）](https://github.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/releases/download/GearSetNative-v1.3.8.0/GearSetNative-1.3.8.0-source.zip)
+[安装包](1.4.1.0/GearSetNative.zip) · [发布说明](1.4.1.0/RELEASE.md) · [SHA-256](1.4.1.0/SHA256SUMS.txt) · [对应源码（AGPL v3）](https://github.com/Alittlerecallinglittlebrother/DalamudCN-Plugins/releases/download/GearSetNative-v1.4.1.0/GearSetNative-1.4.1.0-source.zip)

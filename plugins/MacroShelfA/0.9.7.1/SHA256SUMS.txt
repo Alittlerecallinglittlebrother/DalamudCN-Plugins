@@ -1,0 +1,3 @@
+7fe3cf46dad076c9f4e36697d9efdcddbfe13324b9e8a7377248cac943c20212  MacroShelfA.zip
+df9bfb68edba8cab5d1d4d4c47c14f478e8e304430e749772624c7a5f41ce2ab  icon.png
+fca5a80bfc4cb5e1098fc25f00b0d8ceec80d819e4acca76f165ccfeeb5fa511  RELEASE.md
